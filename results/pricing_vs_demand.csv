@@ -1,0 +1,4 @@
+position,listings,median_reviews_per_month,median_demand_index,median_price,median_fair_price
+Below range,3058,1.36,0.95,60.0,106.56
+Within range,17898,1.54,1.07,109.0,113.35
+Above range,2930,1.0,0.72,225.0,118.04

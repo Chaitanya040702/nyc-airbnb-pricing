@@ -1,0 +1,59 @@
+{
+  "listings_raw": 48895,
+  "listings_analysed": 23886,
+  "hosts": 17526,
+  "scores": {
+    "Neighbourhood and room-type median": {
+      "median_abs_error_usd": 25.0,
+      "median_abs_error_pct": 25.0,
+      "within_25pct": 51.3
+    },
+    "Gradient boosting": {
+      "median_abs_error_usd": 22.4,
+      "median_abs_error_pct": 22.4,
+      "within_25pct": 54.5
+    }
+  },
+  "range_coverage_pct": 74.9,
+  "demand": {
+    "Below range": {
+      "listings": 3058,
+      "median_reviews_per_month": 1.36,
+      "median_demand_index": 0.95,
+      "median_price": 60.0,
+      "median_fair_price": 106.56
+    },
+    "Within range": {
+      "listings": 17898,
+      "median_reviews_per_month": 1.54,
+      "median_demand_index": 1.07,
+      "median_price": 109.0,
+      "median_fair_price": 113.35
+    },
+    "Above range": {
+      "listings": 2930,
+      "median_reviews_per_month": 1.0,
+      "median_demand_index": 0.72,
+      "median_price": 225.0,
+      "median_fair_price": 118.04
+    }
+  },
+  "host_size": {
+    "1 listing": {
+      "listings": 13495,
+      "median_price": 125.0,
+      "share_pct": 56.5
+    },
+    "2-9": {
+      "listings": 8896,
+      "median_price": 80.0,
+      "share_pct": 37.2
+    },
+    "10+": {
+      "listings": 1495,
+      "median_price": 140.0,
+      "share_pct": 6.3
+    }
+  },
+  "bedrooms_found_pct": 25.5
+}
