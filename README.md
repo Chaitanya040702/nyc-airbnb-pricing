@@ -11,7 +11,7 @@ Hosts set prices by guesswork. This project estimates a fair nightly price and a
 ## Summary for a host or property manager
 
 - **Overpriced listings get a third fewer reviews.** Listings priced above their usual range get 0.72 times the reviews of similar listings, against 1.07 for listings within range. Reviews are the closest thing to bookings in this data.
-- **Underpriced listings don't win more guests.** The 3,058 listings below their range charge a median $60 against a fair $107, yet get slightly fewer reviews than average (0.95). Many of those hosts are likely leaving money on the table.
+- **Underpriced listings don't win more guests.** The 3,058 listings below their range charge a median $60 against a fair $107, yet get slightly fewer reviews than average (0.95). Some may be charging too little, but the data can't prove it: a cheaper listing may be smaller or plainer in ways it doesn't show.
 - **Location and room type set most of the price.** The model is typically off by $22 (22%), against $25 for neighbourhood averages. The remaining spread comes from things the data doesn't hold, such as size, photos and amenities.
 
 ![Pricing and reviews](images/pricing_vs_demand.png)
