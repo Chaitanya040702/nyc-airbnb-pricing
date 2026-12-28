@@ -57,7 +57,7 @@ Your price of $180 is within the usual range.
 
 ![Predicted against listed price](images/predicted_vs_actual.png)
 
-**Demand is compared fairly.** Each listing's reviews per month are divided by the median for its borough and room type, so Manhattan entire homes are only compared with Manhattan entire homes. Reviews aren't model inputs, so the comparison isn't circular.
+**Demand is compared fairly.** Each listing's reviews per month are divided by the median for its borough and room type, so Manhattan entire homes are only compared with Manhattan entire homes. Reviews aren't model inputs, so the comparison isn't circular. The size of the gap depends on how it's measured. Overpriced listings get 33% fewer reviews this way, 25% using averages instead of medians, 30% within the same neighbourhood, and 27% after also allowing for minimum stay, host size and availability. Counting only listings with 10 or more reviews gives 23%, and counting total reviews gives 44%.
 
 ## Other findings
 
